@@ -1,0 +1,207 @@
+@import url("https://fonts.googleapis.com/css2?family=Host+Grotesk:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: "Host Grotesk", sans-serif;
+}
+
+div {
+  /* display: flex;
+  align-items: center;
+  justify-content: center; */
+  text-align: center;
+  /* font-weight: bolder; */
+  font-size: 25px;
+}
+
+.main {
+  text-align: left;
+  padding-left: 2em;
+  padding-top: 1em;
+}
+
+.main h1 {
+  color:  rgba(40, 40, 255, 0.902);
+  line-height: 1em;
+  font-size: 80px;
+}
+
+.main-img {
+    max-width: 30%;
+    float: right;
+}
+
+.main p {
+  font-weight: lighter;
+}
+
+.disclaimer-txt {
+    line-height: 1.2;
+    max-width: 300px;
+    font-size: 16px;
+    margin-top: 30px;
+    border-left: 5px solid rgb(255, 3, 3);
+    padding: 5px;
+    color: rgb(43, 42, 42);
+}
+
+.disclaimer-txt span {
+    font-size: 20px;
+    font-weight: 500;
+    color: rgb(255, 3, 3);
+}
+
+/* aside section */
+
+.aside {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+ justify-content: center;
+  gap: 20px;
+  background-color: rgba(2, 17, 90, 0.842);
+}
+
+.aside h4 {
+  text-align: left;
+  line-height: 0.9em;
+  font-size: 40px;
+  font-weight: lighter;
+  color:white;
+}
+
+.aside h4 span {
+    font-weight: 600;
+    color: rgb(0, 221, 255);
+    /* text-decoration:  underline;*/
+} 
+
+.aside button {
+  border: none;
+  padding: 10px 20px;
+  font-size: 20px;
+  color: white;
+  background-color: rgb(2, 82, 255);
+}
+
+.footer {
+  background: rgb(0, 24, 177);
+}
+
+.nav {
+  background-color: rgb(15, 34, 244);
+}
+
+/* this is to layout the page using flexbox. */
+
+.container {
+  height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.container > * {
+  flex: 1 100%;
+  height: 100%;
+}
+.nav {
+  order: 1;
+}
+.main {
+  height: 100svh;
+  flex: 5;
+  order: 1;
+}
+
+.aside {
+  flex: 1;
+  order: 1;
+}
+
+.footer {
+  order: 3;
+}
+
+/*   for both footer and navbar height*/
+
+.footer {
+  padding: 20px;
+}
+
+/*  navigation bar  */
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 60px;
+  color: white;
+  justify-content: space-between;
+  padding: 0 30px;
+}
+
+.nav-logo {
+  font-weight: bold;
+  font-size: 30px;
+}
+
+.navlinks {
+  font-weight: light;
+  display: flex;
+  gap: 30px;
+  font-size: 20px;
+}
+
+
+.navlinks a {
+  text-decoration: none;
+  color: white;
+  display: block;
+}
+
+.navlinks a:hover {
+    color: rgb(0, 251, 255);
+    font-weight: bolder;
+}
+
+/* footer layout */
+
+.footer {
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.footer-logo {
+  color: white;
+}
+
+.right-side {
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-links a,
+.footer-copyrght {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.847);
+}
+
+.footer-links a:hover {
+  color: rgb(255, 255, 255);
+}
+
+.footer-copyrght {
+  text-align: right;
+  font-weight: lighter;
+}
